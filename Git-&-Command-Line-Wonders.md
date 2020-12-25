@@ -15,9 +15,15 @@ Head is a pointer to the last commit of your branch.
 
 From a quick google, it seems that `git rebase` allows to maintain commits' authors whereas `git reset` overwrites them. 
  
-`git commit --allow-empty -m "text here"` - at my previous job, I sometimes needed to commit empty commits to trigger our CI/CD pipeline. 
+`git commit --allow-empty -m "text here"` - at my previous job, I sometimes needed to commit empty commits to trigger/test our CI/CD pipeline. 
 
 
+### Command line
+
+`grep -c ^ <filename>` - count lines in a file. 
+
+`head <filename>` or `head -5 <filename>` show me first (by default) 10 or 5 lines of a file that I can't bother opening. `tail` does the same but for the last lines of a file. I only had to do it one time but doing `head -c <number>` will output the first _n_ of bytes!
 
 
+ 
 
