@@ -23,7 +23,3 @@ From a quick google, it seems that `git rebase` allows to maintain commits' auth
 `grep -c ^ <filename>` - count lines in a file. 
 
 `head <filename>` or `head -5 <filename>` show me first (by default) 10 or 5 lines of a file that I can't bother opening. `tail` does the same but for the last lines of a file. I only had to do it one time but doing `head -c <number>` will output the first _n_ of bytes!
-
-
- 
-
